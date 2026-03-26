@@ -1,0 +1,49 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local configuration (SDK path — не комітити)
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+*.hprof
+*.keystore
+!debug.keystore
+
+# NDK / CMake
+.externalNativeBuild/
+.cxx/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kotlin
+.kotlin/
+
+# Log / temp
+*.log
+*.tmp
+*.temp
+captures/

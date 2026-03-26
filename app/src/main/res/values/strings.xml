@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MP3 з URL</string>
+    <string name="hint_mp3_url">https://…/file.mp3</string>
+    <string name="play">Грати</string>
+    <string name="stop">Стоп</string>
+    <string name="notification_channel">Відтворення</string>
+    <string name="notification_title">Відтворення аудіо</string>
+    <string name="notification_title_bound">Bound: відтворення</string>
+    <string name="notification_channel_bound">Відтворення (bound)</string>
+    <string name="action_stop">Зупинити</string>
+    <string name="error_invalid_url">Введіть коректний http або https посилання</string>
+    <string name="random_seek">Рандомна позиція</string>
+    <string name="wait_for_bind">Зачекайте з’єднання з сервісом</string>
+</resources>

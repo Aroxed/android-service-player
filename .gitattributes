@@ -1,0 +1,7 @@
+# Нормалізація кінців рядків (зручно для Windows/Linux у команді)
+* text=auto
+
+*.bat text eol=crlf
+*.cmd text eol=crlf
+gradlew text eol=lf
+*.sh text eol=lf
